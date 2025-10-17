@@ -1,2 +1,2 @@
-console.log ("teste, testando") 
-console.log ("testando")
+let nome = "Raquel"
+console.log (nome) 
